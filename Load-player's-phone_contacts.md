@@ -1,4 +1,4 @@
-```
+```lua
 function LoadPlayerPhoneContacts(player)
 	local query = mariadb_prepare(sql, "SELECT * FROM phone_contacts WHERE phone_contacts.owner_id = ? ORDER BY phone_contacts.name;", PlayerData[player].accountid)
 
