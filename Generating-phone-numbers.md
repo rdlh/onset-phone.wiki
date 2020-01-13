@@ -1,4 +1,4 @@
-```
+```lua
 if result['phone_number'] and result['phone_number'] ~= "" then
 	PlayerData[player].phone_number = tostring(result['phone_number'])
 else
